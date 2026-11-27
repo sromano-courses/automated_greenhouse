@@ -24,7 +24,6 @@ class AutomatedGreenhouse:
     - Actuator 1: SG90 Roof Vent Servo Motor on Pin 12 (BOARD mode, 50Hz PWM).
     """
 
-    DHT_PIN = 7
     BUTTON_PIN = 16
     SERVO_PIN = 12
     SERVO_SETTLE_DELAY = 0.25
