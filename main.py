@@ -16,12 +16,7 @@ def main():
     try:
         while True:
             try:
-                gh.manage_ventilation()
-                if gh.storm_alert:
-                    print(f"[STORM OVERRIDE] Button Pressed! Vent Forced Closed ({gh.vent_angle:.0f}°)")
-                else:
-                    temp, hum = gh.read_climate()
-                    print(f"[AUTO CLIMATE] Temp: {temp:.1f}°C | Humidity: {hum:.1f}% | Vent Angle: {gh.vent_angle:.0f}°")
+                print("Do YOUR things!")
             except AutomatedGreenhouseError as err:
                 print(f"[SENSOR WARNING] {err} — keeping current vent angle ({gh.vent_angle:.0f}°)")
             time.sleep(2.0)
